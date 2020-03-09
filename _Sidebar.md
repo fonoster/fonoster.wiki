@@ -1,2 +1,2 @@
 * [Home](.)
-* [API](api)
+* [API Reference](api)
