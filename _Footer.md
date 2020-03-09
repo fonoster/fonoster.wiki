@@ -1,0 +1,1 @@
+Copyright (C) 2020 by [Fonoster Inc](https://fonoster.com)
