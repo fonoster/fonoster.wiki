@@ -1,6 +1,3 @@
-API Reference
---------------
-
 ## Classes
 
 <dl>
