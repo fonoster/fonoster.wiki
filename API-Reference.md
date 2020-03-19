@@ -1,17 +1,13 @@
 <a name="AppManager"></a>
 
 ## AppManager ⇐ <code>AbstractService</code>
-Use YAPS AppMAnager, a capability of YAPS Systems Manager,
-to create, manage, and deploy an application. The AppManager requires of a
-running YAPS platform.
-
 **Kind**: global class  
 **Extends**: <code>AbstractService</code>  
 
 * [AppManager](#AppManager) ⇐ <code>AbstractService</code>
     * [new AppManager(options)](#new_AppManager_new)
     * [.createApp(request)](#AppManager+createApp) ⇒ <code>Promise.&lt;App&gt;</code>
-    * [.getApp(name)](#AppManager+getApp) ⇒ <code>App</code>
+    * [.getApp(name)](#AppManager+getApp) ⇒ <code>Promise.&lt;App&gt;</code>
 
 <a name="new_AppManager_new"></a>
 
@@ -39,7 +35,10 @@ appmanager.listApps()
 ```
 <a name="AppManager+createApp"></a>
 
-### appManager.createApp(request) ⇒ <code>Promise.&lt;App&gt;</code>
+### appmanager
+Use YAPS AppMAnager, a capability of YAPS Systems Manager,
+to create, manage, and deploy an application. The AppManager requires of a
+running YAPS platform..createApp(request) ⇒ <code>Promise.&lt;App&gt;</code>
 Creates a new application.
 
 **Kind**: instance method of [<code>AppManager</code>](#AppManager)  
@@ -71,11 +70,14 @@ appmanager.createApp(request)
 ```
 <a name="AppManager+getApp"></a>
 
-### appManager.getApp(name) ⇒ <code>App</code>
+### appmanager
+Use YAPS AppMAnager, a capability of YAPS Systems Manager,
+to create, manage, and deploy an application. The AppManager requires of a
+running YAPS platform..getApp(name) ⇒ <code>Promise.&lt;App&gt;</code>
 Retrives a single application by its reference.
 
 **Kind**: instance method of [<code>AppManager</code>](#AppManager)  
-**Returns**: <code>App</code> - [application]  
+**Returns**: <code>Promise.&lt;App&gt;</code> - [application]  
 
 | Param | Type | Description |
 | --- | --- | --- |
