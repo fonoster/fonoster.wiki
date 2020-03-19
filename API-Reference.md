@@ -10,8 +10,8 @@ running YAPS platform.
 
 * [AppManager](#AppManager) ⇐ <code>AbstractService</code>
     * [new AppManager(options)](#new_AppManager_new)
-    * [.getApp(name)](#AppManager+getApp) ⇒ <code>Promise.&lt;App&gt;</code>
     * [.createApp(request)](#AppManager+createApp) ⇒ <code>Promise.&lt;App&gt;</code>
+    * [.getApp(name)](#AppManager+getApp) ⇒ <code>App</code>
 
 <a name="new_AppManager_new"></a>
 
@@ -35,25 +35,6 @@ const appmanager = new YAPS.AppManager()
 appmanager.listApps()
 .then(result => {
    console.log(result)            // successful response
-}).catch(e => console.error(e))   // an error occurred
-```
-<a name="AppManager+getApp"></a>
-
-### appManager.getApp(name) ⇒ <code>Promise.&lt;App&gt;</code>
-Retrives a single application by its reference.
-
-**Kind**: instance method of [<code>AppManager</code>](#AppManager)  
-**Returns**: <code>Promise.&lt;App&gt;</code> - app - The application  
-
-| Param | Type | Description |
-| --- | --- | --- |
-| name | <code>string</code> | The app identifier |
-
-**Example**  
-```js
-appmanager.getApp(name)
-.then(result => {
-   console.log(result)            // returns the app object
 }).catch(e => console.error(e))   // an error occurred
 ```
 <a name="AppManager+createApp"></a>
@@ -84,6 +65,25 @@ const request = {
 }
 
 appmanager.createApp(request)
+.then(result => {
+   console.log(result)            // returns the app object
+}).catch(e => console.error(e))   // an error occurred
+```
+<a name="AppManager+getApp"></a>
+
+### appManager.getApp(name) ⇒ <code>App</code>
+Retrives a single application by its reference.
+
+**Kind**: instance method of [<code>AppManager</code>](#AppManager)  
+**Returns**: <code>App</code> - [application]  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| name | <code>string</code> | The app identifier |
+
+**Example**  
+```js
+appmanager.getApp(name)
 .then(result => {
    console.log(result)            // returns the app object
 }).catch(e => console.error(e))   // an error occurred
