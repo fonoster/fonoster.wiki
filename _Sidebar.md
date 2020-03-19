@@ -1,3 +1,3 @@
 * [Home](.)
 * [Roadmap](roadmap)
-* [API Reference](api)
+* [API Reference](API Reference)
