@@ -7,15 +7,6 @@ running YAPS platform.
 
 **Kind**: global class  
 **Extends**: <code>AbstractService</code>  
-**Properties**
-
-| Name | Type | Description |
-| --- | --- | --- |
-| options.endpoint | <code>string</code> | The endpoint URI to send requests to. The endpoint should be a string like '{serviceHost}:{servicePort}'. |
-| options.accessKeyId | <code>string</code> | your YAPS access key ID. |
-| options.accessKeySecret | <code>string</code> | your YAPS secret access key. |
-| options.bucket | <code>string</code> | The bucket to upload apps and media files. |
-
 
 * [AppManager](#AppManager) ⇐ <code>AbstractService</code>
     * [new AppManager(options)](#new_AppManager_new)
@@ -31,6 +22,10 @@ Constructs a service object.
 | Param | Type | Description |
 | --- | --- | --- |
 | options | <code>Options</code> | Overwrite for the service's defaults configuration Use the Options object to overwrite the service default configuration. |
+| options.endpoint | <code>string</code> | The endpoint URI to send requests to. The endpoint should be a string like '{serviceHost}:{servicePort}'. |
+| options.accessKeyId | <code>string</code> | your YAPS access key ID. |
+| options.accessKeySecret | <code>string</code> | your YAPS secret access key. |
+| options.bucket | <code>string</code> | The bucket to upload apps and media files. |
 
 **Example**  
 ```js
