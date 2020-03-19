@@ -48,8 +48,7 @@ Constructs a service object.
 | options | [<code>Options</code>](#Options) | Overwrite for the service's defaults configuration. |
 
 **Example**  
-```Basic example```
-
+```js
 const YAPS = require('@yaps/sdk')
 const appmanager = new YAPS.AppManager()
 
@@ -57,6 +56,7 @@ appmanager.listApps()
 .then(result => {
    console.log(result)            // successful response
 }).catch(e => console.error(e))   // an error occurred
+```
 <a name="AppManager+listApps"></a>
 
 ### appmanager.listApps(request) ⇒ <code>Promise.&lt;Array.&lt;App&gt;&gt;</code>
