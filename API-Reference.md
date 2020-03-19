@@ -1,13 +1,38 @@
+## Classes
+
+<dl>
+<dt><a href="#AppManager">AppManager</a> ⇐ <code>AbstractService</code></dt>
+<dd><p>Use YAPS AppMAnager, a capability of YAPS Systems Manager,
+to create, manage, and deploy an application. The AppManager requires of a
+running YAPS platform.</p>
+</dd>
+</dl>
+
+## Typedefs
+
+<dl>
+<dt><a href="#App">App</a> : <code>Object</code></dt>
+<dd><p>Application object</p>
+</dd>
+<dt><a href="#Options">Options</a> : <code>Object</code></dt>
+<dd><p>Use the Options object to overwrite the service default configuration.</p>
+</dd>
+</dl>
+
 <a name="AppManager"></a>
 
 ## AppManager ⇐ <code>AbstractService</code>
+Use YAPS AppMAnager, a capability of YAPS Systems Manager,
+to create, manage, and deploy an application. The AppManager requires of a
+running YAPS platform.
+
 **Kind**: global class  
 **Extends**: <code>AbstractService</code>  
 
 * [AppManager](#AppManager) ⇐ <code>AbstractService</code>
     * [new AppManager(options)](#new_AppManager_new)
-    * [.createApp(request)](#AppManager+createApp) ⇒ <code>Promise.&lt;App&gt;</code>
-    * [.getApp(name)](#AppManager+getApp) ⇒ <code>Promise.&lt;App&gt;</code>
+    * [.getApp(name)](#AppManager+getApp) ⇒ [<code>Promise.&lt;App&gt;</code>](#App)
+    * [.createApp(request)](#AppManager+createApp) ⇒ [<code>Promise.&lt;App&gt;</code>](#App)
 
 <a name="new_AppManager_new"></a>
 
@@ -17,11 +42,7 @@ Constructs a service object.
 
 | Param | Type | Description |
 | --- | --- | --- |
-| options | <code>Options</code> | Overwrite for the service's defaults configuration Use the Options object to overwrite the service default configuration. |
-| options.endpoint | <code>string</code> | The endpoint URI to send requests to. The endpoint should be a string like '{serviceHost}:{servicePort}'. |
-| options.accessKeyId | <code>string</code> | your YAPS access key ID. |
-| options.accessKeySecret | <code>string</code> | your YAPS secret access key. |
-| options.bucket | <code>string</code> | The bucket to upload apps and media files. |
+| options | [<code>Options</code>](#Options) | Overwrite for the service's defaults configuration. |
 
 **Example**  
 ```js
@@ -33,16 +54,32 @@ appmanager.listApps()
    console.log(result)            // successful response
 }).catch(e => console.error(e))   // an error occurred
 ```
+<a name="AppManager+getApp"></a>
+
+### appmanager.getApp(name) ⇒ [<code>Promise.&lt;App&gt;</code>](#App)
+Retrives a single application by its reference.
+
+**Kind**: instance method of [<code>AppManager</code>](#AppManager)  
+**Returns**: [<code>Promise.&lt;App&gt;</code>](#App) - app - The application  
+
+| Param | Type | Description |
+| --- | --- | --- |
+| name | <code>string</code> | The app identifier |
+
+**Example**  
+```js
+appmanager.getApp(name)
+.then(result => {
+   console.log(result)            // returns the app object
+}).catch(e => console.error(e))   // an error occurred
+```
 <a name="AppManager+createApp"></a>
 
-### appmanager
-Use YAPS AppMAnager, a capability of YAPS Systems Manager,
-to create, manage, and deploy an application. The AppManager requires of a
-running YAPS platform..createApp(request) ⇒ <code>Promise.&lt;App&gt;</code>
+### appmanager.createApp(request) ⇒ [<code>Promise.&lt;App&gt;</code>](#App)
 Creates a new application.
 
 **Kind**: instance method of [<code>AppManager</code>](#AppManager)  
-**Returns**: <code>Promise.&lt;App&gt;</code> - - The application just created.  
+**Returns**: [<code>Promise.&lt;App&gt;</code>](#App) - - The application just created.  
 **Todo**
 
 - [ ] if the file uploading fails the state of the application should
@@ -68,25 +105,35 @@ appmanager.createApp(request)
    console.log(result)            // returns the app object
 }).catch(e => console.error(e))   // an error occurred
 ```
-<a name="AppManager+getApp"></a>
+<a name="App"></a>
 
-### appmanager
-Use YAPS AppMAnager, a capability of YAPS Systems Manager,
-to create, manage, and deploy an application. The AppManager requires of a
-running YAPS platform..getApp(name) ⇒ <code>Promise.&lt;App&gt;</code>
-Retrives a single application by its reference.
+## App : <code>Object</code>
+Application object
 
-**Kind**: instance method of [<code>AppManager</code>](#AppManager)  
-**Returns**: <code>Promise.&lt;App&gt;</code> - [application]  
+**Kind**: global typedef  
+**Properties**
 
-| Param | Type | Description |
+| Name | Type | Description |
 | --- | --- | --- |
-| name | <code>string</code> | The app identifier |
+| status | <code>App.Status</code> | Current status of the application. |
+| name | <code>string</code> | A name, globally unique, for the application. |
+| description | <code>string</code> | A description for the application. |
+| createTime | <code>number</code> | Time the application was created. |
+| updateTime | <code>number</code> | Last time the application was updated. |
+| labels | <code>map</code> | Metadata for this application. |
 
-**Example**  
-```js
-appmanager.getApp(name)
-.then(result => {
-   console.log(result)            // returns the app object
-}).catch(e => console.error(e))   // an error occurred
-```
+<a name="Options"></a>
+
+## Options : <code>Object</code>
+Use the Options object to overwrite the service default configuration.
+
+**Kind**: global typedef  
+**Properties**
+
+| Name | Type | Description |
+| --- | --- | --- |
+| endpoint | <code>string</code> | The endpoint URI to send requests to. The endpoint should be a string like '{serviceHost}:{servicePort}'. |
+| accessKeyId | <code>string</code> | your YAPS access key ID. |
+| accessKeySecret | <code>string</code> | your YAPS secret access key. |
+| bucket | <code>string</code> | The bucket to upload apps and media files. |
+
