@@ -1,5 +1,11 @@
 * [Home](.)
 * [Roadmap](roadmap)
-* [API Reference](API%20Reference)
-  * [AppManager](AppManager) 
+* [API Reference](Verbs)
+  * [Verbs](Verbs)
+  * [AbstractTTS](AbstractTTS)
+  * [MaryTTS](MaryTTS)
+  * [AppManager](AppManager)
+  * [Numbers](Numbers)
+  * [Domains](Domains)
   * [Storage](Storage)
+
