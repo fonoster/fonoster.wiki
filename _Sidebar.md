@@ -5,7 +5,9 @@
   * [AbstractTTS](AbstractTTS)
   * [MaryTTS](MaryTTS)
   * [AppManager](AppManager)
+  * [Providers](Providers)
   * [Numbers](Numbers)
   * [Domains](Domains)
+  * [Agents](Agents)
   * [Storage](Storage)
 
