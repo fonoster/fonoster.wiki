@@ -11,7 +11,7 @@ to upload, download, and delete objects.
 * [Storage](#Storage) ⇐ <code>FonosService</code>
     * [new Storage()](#new_Storage_new)
     * [.uploadObject(request)](#Storage+uploadObject)
-    * [.getObjectURL(request)](#Storage+getObjectURL) ⇒ <code>string</code>
+    * [.getObjectURL(request)](#Storage+getObjectURL) ⇒ <code>Promise.&lt;string&gt;</code>
 
 <a name="new_Storage_new"></a>
 
@@ -60,11 +60,11 @@ storage.uploadObject(request)
 ```
 <a name="Storage+getObjectURL"></a>
 
-### storage.getObjectURL(request) ⇒ <code>string</code>
+### storage.getObjectURL(request) ⇒ <code>Promise.&lt;string&gt;</code>
 Get Object URL.
 
 **Kind**: instance method of [<code>Storage</code>](#Storage)  
-**Returns**: <code>string</code> - localy accessible URL to the object  
+**Returns**: <code>Promise.&lt;string&gt;</code> - localy accessible URL to the object  
 **Throws**:
 
 - if bucket or object does not exist
@@ -85,6 +85,6 @@ const request = {
 
 storage.getObjectURL(request)
 .then(result => {
-  console.log(result)            // returns a localy accesible URL
+  console.log(result)
 }).catch(e => console.error(e))  // an error occurred
 ```
