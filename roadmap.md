@@ -1,9 +1,9 @@
-# Yet Another Phone System (YAPS) Roadmap
+# Project Fonos
 
 The following is only a selection of some of the major features we plan to
 implement in the near future. To get a more complete overview of planned features
 and current work, see the issue trackers for the various repositories, for example,
-the [YAPS ecosystem](https://github.com/fonoster/yaps).
+the [Fonos ecosystem](https://github.com/fonoster/fonos).
 
 ## Media Controller(MC)
 
@@ -26,11 +26,9 @@ Component Specs:
 - Must push all media file to a centralized location(FS)
 - Must be able to run unsecured code(sandboxed)
 
-Note: The MC component will not provide with a deploy/undeploy logic
-
 TODO:
 
-- [ ] Draft `admin` functions(yaps.admin, yaps.logging, yaps.auth, yaps.storage...)
+- [x] Draft `admin` functions(fonos.admin, fonos.logging, fonos.auth, yaps.storage...)
 - [x] Implement API to push files to the FS
 - [x] Create simplified Voice APIS base on verbs
 
