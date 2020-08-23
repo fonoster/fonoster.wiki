@@ -1,1 +1,1 @@
-Welcome to the yaps wiki!
+Welcome to the FONOS wiki!
