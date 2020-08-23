@@ -1,2 +1,2 @@
 * [Home](.)
-* [Guides](Guides)
+* [Guides](guides/index)
