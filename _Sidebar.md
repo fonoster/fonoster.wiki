@@ -1,6 +1,4 @@
 * [Home](.)
 * [VOIP Net](VOIP_Net)
 * [Programmable Voice](Programmable_Voice)
-* [Storage](Storage)
-* [Secrets](Secrets)
 * [API Reference](Reference)
