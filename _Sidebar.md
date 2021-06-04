@@ -1,2 +1,2 @@
 * [Home](.)
-* [Guides](guides/index)
+* [Maintainers Notes](maintainers/index)
