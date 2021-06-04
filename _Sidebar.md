@@ -1,2 +1,2 @@
 * [Home](.)
-* [Maintainers Notes](maintainers/index)
+* [Maintainers Notes](maintainers notes/index)
