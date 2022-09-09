@@ -1,1 +1,1 @@
-Copyright (C) 2021 by [Fonoster Inc](https://fonoster.com)
+Copyright (C) 2022 by [Fonoster Inc](https://fonoster.com)
