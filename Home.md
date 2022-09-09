@@ -1,1 +1,1 @@
-Welcome to the FONOS wiki!
+PLACEHOLDER FOR WIKI
